@@ -1,4 +1,9 @@
 > **Markdown help:** See [markdown-guide.md](../pages/markdown-guide.md) for formatting tips and a reflection template.
+
 # Week 3 Reflection
 
 Reflect 3: What does “authenticity” mean when identity is co-constructed with AI?
+
+My overall thoughts with this AI selfie assignment is that I am surprised with how accurate ChatGPT’s response was based off of the selfie I put in when asking my initial prompt to make me a movie star at the Met Gala with Tom Brady as my plus one. Not only did I ask for a change of scenery, but also a celebrity next to me. I think if I did not send a selfie of myself and just described myself, it would not have been as accurate, especially because I have more unique facial features such as freckles, blue eyes, and dimples. However it generated exactly what I told it to, one thing I did notice is that it did take my face and accurately represented the setting I prompted it to, but my face looks slightly different. It looks airbrushed and not as realistic looking.
+
+In the second generated image, I prompted ChatGPT to completely change the setting but still use the original selfie that I sent in. I was surprised that it was able to have accurate equipment, and school colors of my uniform and even a backpack as an extra element to add to the full effect. It did not change much of my initial features from the first selfie, the second generated image actually looks more alike to the original selfie than the first generated selfie. Overall I would say ChatGPT was accurate with generating an image of what looks like me, however there are slight differences. Some differences I notice my skin looks much smoother and fake looking, as well as my eye shape looks very different. My features in my original selfie look much softer, whereas in the AI generator version, there are more pronounced and sharp features such as my eyes being less wide.

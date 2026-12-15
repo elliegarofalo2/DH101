@@ -1,6 +1,6 @@
 # DH101 — Digital Humanities Portfolio
 
-Course portfolio and academic website for **Ellie Garofalo** in **DH 101 (Spring 2026)**.
+Course portfolio and academic website for **Ellie Garofalo** in **DH 101 (Fall 2026)**.
 
 ---
 
@@ -15,14 +15,12 @@ This repository includes a responsive personal website (`index.html`) featuring:
 
 ### Viewing the Website
 
-1. **Locally in any browser**:
-   - Double-click `index.html` or open it directly in Safari, Chrome, Firefox, or Edge.
-2. **Via GitHub Pages**:
-   - Go to your repository settings on GitHub (`Settings` > `Pages`).
-   - Under **Build and deployment**, select `Deploy from a branch` and choose `main` / `/ (root)`.
-   - Your site will be published at `https://elliegarofalo2.github.io/DH101/`.
+1. **Expected GitHub Pages URL:** [https://elliegarofalo2.github.io/DH101/](https://elliegarofalo2.github.io/DH101/) (enable Pages in repository settings before submission)
+2. **Locally in any browser:** Open `index.html` directly or serve the folder with a static local server.
+3. **Updates:** GitHub Pages deploys this repository from the `main` branch under repository settings.
 
 ---
 
 - **Markdown help:** see [markdown-guide.md](pages/markdown-guide.md)
+- **Course pages:** [How I Use AI](pages/how-i-use-ai.md), [Accessibility](pages/accessibility.md), [Sustainability & Ethics](pages/sustainability.md)
 - **Author:** Ellie Garofalo
